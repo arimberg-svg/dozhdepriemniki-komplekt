@@ -267,6 +267,45 @@ h1 span { color: var(--brand); }
 .card p { margin: 0; color: var(--muted); font-weight: 600; font-size: 14px; }
 .quote p { color: var(--text); }
 
+.sku-list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.sku {
+  text-align: left;
+  font: inherit;
+  border: 1px solid rgba(66, 8, 168, 0.28);
+  background: #fff8c5;
+  border-radius: 14px;
+  padding: 14px 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.sku .who { color: var(--p); }
+
+.sku code {
+  display: block;
+  font-family: inherit;
+  font-size: clamp(16px, 3.2vw, 20px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  background: transparent;
+}
+
+.order-note {
+  background: var(--warn-bg);
+  border: 1px solid #f0d78c;
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.order-note .who { color: var(--warn); }
+.order-note p:last-child { margin: 0; font-weight: 600; color: var(--text); font-size: 15px; }
+
 .table-wrap { overflow-x: auto; margin-top: 8px; }
 
 table {

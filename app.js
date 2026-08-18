@@ -10,7 +10,7 @@ function flash(text) {
   }, 1400);
 }
 
-document.querySelectorAll(".phrase").forEach((btn) => {
+document.querySelectorAll(".phrase, .sku").forEach((btn) => {
   btn.addEventListener("click", async () => {
     const text = btn.dataset.copy || btn.textContent.trim();
     try {
