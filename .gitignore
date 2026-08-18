@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+.cursor/
+*.pdf
+Текстом.txt
+dozhdepriemnik-komplekt-shema.png
+assets/schema.png
+assets/passport.png
+assets/logo-umikhalycha.png
