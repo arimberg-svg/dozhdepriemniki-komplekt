@@ -163,7 +163,7 @@ h1 span { color: var(--brand); }
   color: var(--muted);
 }
 
-.tabs {
+.toc {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -175,19 +175,18 @@ h1 span { color: var(--brand); }
   background: color-mix(in srgb, var(--bg) 88%, transparent);
 }
 
-.tab {
-  font: inherit;
+.toc a {
   font-size: 13px;
   font-weight: 800;
+  text-decoration: none;
   border: 1px solid var(--stroke);
   background: var(--paper);
-  color: var(--muted);
+  color: var(--p);
   border-radius: 999px;
   padding: 8px 14px;
-  cursor: pointer;
 }
 
-.tab.on {
+.toc a:hover {
   background: var(--p);
   border-color: var(--p);
   color: #fff;
@@ -199,10 +198,11 @@ h1 span { color: var(--brand); }
   border-radius: var(--radius);
   padding: clamp(16px, 3vw, 28px);
   box-shadow: var(--shadow);
-  margin-bottom: 48px;
+  margin-bottom: 16px;
+  scroll-margin-top: 88px;
 }
 
-.hidden { display: none !important; }
+.panel:last-of-type { margin-bottom: 48px; }
 
 .panel h2 {
   font-family: var(--display);
@@ -469,14 +469,13 @@ td:first-child { font-weight: 700; }
 @media (max-width: 720px) {
   .brand-tag { display: none; }
   .stats, .grid-2, .pills-row { grid-template-columns: 1fr; }
-  .tabs { top: 56px; }
+  .toc { top: 56px; }
   .chip { display: none; }
 }
 
 @media print {
-  .bg-glow, .tabs, .toast, .foot, .chip { display: none !important; }
+  .bg-glow, .toc, .toast, .foot, .chip { display: none !important; }
   .top { position: static; }
-  .tab-panel.hidden { display: block !important; }
   .panel { box-shadow: none; break-inside: avoid; }
   body { background: #fff; }
 }
